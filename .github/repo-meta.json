@@ -1,0 +1,27 @@
+{
+  "description": "Partnerships Manager Agent: AI marketplace listing agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps marketplace, directory and registry listings true today with rule checks and timestamped proof. Free under Apache-2.0.",
+  "homepage": "https://github.com/bhaweshtibrewal/xtarvrse-skills",
+  "topics": [
+    "partnerships",
+    "marketplace",
+    "app-directory",
+    "directory-submission",
+    "mcp-registry",
+    "listings",
+    "distribution",
+    "integrations",
+    "go-to-market",
+    "agent-skills",
+    "claude-skills",
+    "claude-code-skill",
+    "agents-md",
+    "codex-skills",
+    "chatgpt-skills",
+    "gemini-skills",
+    "cursor-skills",
+    "copilot-skills",
+    "ai-agent-skills",
+    "xtarvrse"
+  ],
+  "social_preview": "assets/social-preview.png"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "partnerships-manager-agent",
+  "description": "An AI partnerships manager for a software product: marketplace, directory and registry listings with text that is true today (rule checks, tick tables, one go per public act, timestamped proof from a recheck script) plus partner programmes (integration, co-marketing, referral and reseller partners scored for fit, with one-page briefs and a joint launch checklist). Use when you file, audit or update listings, check which listings are still live, look for integration or co-marketing partners or plan a joint launch. Not for launch-day timing (use launch-planner-agent) or contract terms (use contracts-manager-agent).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/partnerships-manager-agent",
+  "repository": "https://github.com/bhaweshtibrewal/partnerships-manager-agent",
+  "license": "Apache-2.0",
+  "keywords": ["partnerships", "agent skill", "xtarvrse"]
+}
