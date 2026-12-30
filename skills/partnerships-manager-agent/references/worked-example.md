@@ -33,7 +33,7 @@ Store Four stays unverified. A person opens it in a browser and records what the
 ## Directory Two
 
 The listing was removed. The rules page fetched today says listings need a working install link. Company A's moved
-last month. The tick table shows one false tick ("install link works"). Fix: update the link. A go request goes to the
+last month. That is the likely cause: the directory gave no reason. The tick table shows one false tick ("install link works"). Fix: update the link. A go request goes to the
 owner: act = form update, cost = free.
 
 ## First partner candidate
