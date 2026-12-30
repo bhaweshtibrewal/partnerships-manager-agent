@@ -129,27 +129,27 @@
 <line x1="1183.8" y1="212.0" x2="1220.1" y2="113.5" stroke="#17803F" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="776.5" y1="316.6" x2="832.1" y2="161.6" stroke="#17803F" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="776.5" y1="316.6" x2="799.4" y2="107.0" stroke="#17803F" stroke-opacity="0.4" stroke-width="1.2"/>
-<circle cx="1220.1" cy="113.5" r="20" fill="url(#halo)"/>
+<circle cx="1220.1" cy="113.5" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="1220.1" cy="113.5" r="4.2" fill="#17803F"/>
-<circle cx="1220.1" cy="113.5" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
-<circle cx="940.6" cy="91.6" r="20" fill="url(#halo)"/>
+<circle cx="1220.1" cy="113.5" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
+<circle cx="940.6" cy="91.6" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="940.6" cy="91.6" r="4.2" fill="#17803F"/>
-<circle cx="940.6" cy="91.6" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
-<circle cx="799.4" cy="107.0" r="20" fill="url(#halo)"/>
+<circle cx="940.6" cy="91.6" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
+<circle cx="799.4" cy="107.0" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="799.4" cy="107.0" r="4.2" fill="#17803F"/>
-<circle cx="799.4" cy="107.0" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
-<circle cx="832.1" cy="161.6" r="20" fill="url(#halo)"/>
+<circle cx="799.4" cy="107.0" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
+<circle cx="832.1" cy="161.6" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="832.1" cy="161.6" r="4.2" fill="#17803F"/>
-<circle cx="832.1" cy="161.6" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
-<circle cx="1138.0" cy="149.2" r="20" fill="url(#halo)"/>
+<circle cx="832.1" cy="161.6" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
+<circle cx="1138.0" cy="149.2" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="1138.0" cy="149.2" r="4.2" fill="#17803F"/>
-<circle cx="1138.0" cy="149.2" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
-<circle cx="1183.8" cy="212.0" r="20" fill="url(#halo)"/>
+<circle cx="1138.0" cy="149.2" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
+<circle cx="1183.8" cy="212.0" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="1183.8" cy="212.0" r="4.2" fill="#17803F"/>
-<circle cx="1183.8" cy="212.0" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
-<circle cx="776.5" cy="316.6" r="20" fill="url(#halo)"/>
+<circle cx="1183.8" cy="212.0" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
+<circle cx="776.5" cy="316.6" r="20" fill="#17803F" fill-opacity=".14"/>
 <circle cx="776.5" cy="316.6" r="4.2" fill="#17803F"/>
-<circle cx="776.5" cy="316.6" r="9" fill="none" stroke="#17803F" stroke-opacity=".45"/>
+<circle cx="776.5" cy="316.6" r="9" fill="none" stroke="#17803F" stroke-opacity=".5"/>
 <circle cx="640.4" cy="370.1" r="0.8" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="903.7" cy="212.8" r="0.9" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="999.1" cy="37.3" r="0.8" fill="#7A766E" fill-opacity=".5"/>
@@ -213,9 +213,9 @@
 <rect width="1280" height="400" fill="url(#fade)"/>
 </g>
 <rect x=".5" y=".5" width="1279" height="399" rx="18" fill="none" stroke="#E2DED6"/>
-<rect x="56" y="52" width="269" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
+<rect x="56" y="52" width="395" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
 <circle cx="73" cy="67" r="4.5" fill="#17803F"/>
-<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">XTARVRSE SKILLS  ·  SALES</text>
+<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">BHAWESH TIBREWAL  ·  AI AGENT  ·  SALES</text>
 <text x="53" y="186" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-1.5" fill="#0E0E11">Partnerships Manager Agent</text>
 <text x="56" y="230" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#45433F">List a product in marketplaces and registries with true text</text>
 <rect x="56.5" y="303.5" width="614" height="41" rx="20" fill="#F1EFEA" stroke="#E2DED6"/>

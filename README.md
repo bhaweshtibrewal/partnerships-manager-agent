@@ -2,12 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Partnerships Manager Agent: List a product in marketplaces and registries with true text. A free, open-source AI agent skill from Xtarvrse Skills." width="100%">
+  <img src="assets/banner-light.png" alt="Partnerships Manager Agent: List a product in marketplaces and registries with true text. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Partnerships Manager Agent: AI marketplace listing agent
-
-**List a product in marketplaces and registries with true text**
 
 [![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/partnerships-manager-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/partnerships-manager-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/partnerships-manager-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/partnerships-manager-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/partnerships-manager-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/partnerships-manager-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/partnerships-manager-agent/SKILL.md)
 
