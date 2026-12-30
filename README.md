@@ -1,25 +1,77 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Partnerships Manager Agent: List a product in marketplaces and registries with true text. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="Partnerships Manager Agent: List a product in marketplaces and registries with true text. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Partnerships Manager Agent: AI marketplace listing agent
 
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/partnerships-manager-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/partnerships-manager-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/partnerships-manager-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/partnerships-manager-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/partnerships-manager-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/partnerships-manager-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/partnerships-manager-agent/SKILL.md)
+<h3>The partnerships manager that checks your listings are still live.</h3>
 
-**Works with**
+Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.2.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/partnerships-manager-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
-[Install](#quick-install) · [MCP](#use-it-over-mcp) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+<h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">All 115 AI agents</a></h3>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a listing that has gone missing, then the reason, the fix and the request for a go." width="100%"></picture></p>
 
 </div>
 
 **Partnerships Manager Agent** is a free, open-source AI agent skill. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and timestamped proof after. It also scores and briefs integration and co-marketing partners. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+## What it does
+
+<h3>Blocked is not the same as live</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Blocked is not the same as live: quoted from the worked example" width="470">
+
+When a site refuses the check, the listing stays unverified until a person looks.
+
+<br clear="all">
+
+<h3>Every tick box is true</h3>
+
+<img align="right" src="assets/row-2.svg" alt="Every tick box is true: quoted from the worked example" width="470">
+
+A box you cannot honestly tick stops the submission and comes with what would fix it.
+
+<br clear="all">
+
+<h3>Partners scored before you write</h3>
+
+<img align="right" src="assets/row-3.svg" alt="Partners scored before you write: quoted from the worked example" width="470">
+
+Shared buyers, value, effort and reach decide who gets a brief.
+
+<br clear="all">
+
+<h3>Paid tiers have to earn it</h3>
+
+<img align="right" src="assets/row-4.svg" alt="Paid tiers have to earn it: quoted from the worked example" width="470">
+
+It sets the price against what the free route already gives you.
+
+<br clear="all">
+
+**What it won't do:** launch-day timing (use the [Launch Planner Agent](https://github.com/bhaweshtibrewal/launch-planner-agent)) or contract terms (use the [Contracts Manager Agent](https://github.com/bhaweshtibrewal/contracts-manager-agent)).
+
+<details>
+<summary><b>Everything it does, in full</b></summary>
+
+The Partnerships Manager agent gets the product listed where buyers look and finds partners worth a brief.
+
+1. **Listing recheck script.** `listing_recheck.py` records each listing's HTTP status and registry answer with a
+   timestamp. Blocked pages stay unverified.
+2. **Rules fetched today.** A dated copy of each directory's rules and the eligibility rule quoted.
+3. **Tick tables.** One row per form checkbox with the fact behind it.
+4. **One go per public act.** Exact text, account, cost and proof command in one request.
+5. **Listings kept in step.** Sync steps after every product change and reviewer reply drafts.
+6. **Partner programme.** Integration, co-marketing, referral and reseller partners scored for fit, one-page briefs,
+   a private ecosystem map and a joint launch checklist.
+
+</details>
 
 ## Quick install
 
@@ -45,18 +97,38 @@ claude mcp add crew -- npx -y bhaweshtibrewal-crew
 
 Setup lines for other clients are in the [MCP server README](https://github.com/bhaweshtibrewal/bhaweshtibrewal-crew#readme).
 
-## What it does
+<details>
+<summary><b>First run, how it works and the rules it follows</b></summary>
 
-The Partnerships Manager agent gets the product listed where buyers look and finds partners worth a brief.
+## First run
 
-1. **Listing recheck script.** `listing_recheck.py` records each listing's HTTP status and registry answer with a
-   timestamp. Blocked pages stay unverified.
-2. **Rules fetched today.** A dated copy of each directory's rules and the eligibility rule quoted.
-3. **Tick tables.** One row per form checkbox with the fact behind it.
-4. **One go per public act.** Exact text, account, cost and proof command in one request.
-5. **Listings kept in step.** Sync steps after every product change and reviewer reply drafts.
-6. **Partner programme.** Integration, co-marketing, referral and reseller partners scored for fit, one-page briefs,
-   a private ecosystem map and a joint launch checklist.
+On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
+`.crew/partnerships-manager-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
+defaults. It finds your listings register and approved description, then asks which categories are in scope and how often to recheck. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
+variable names.
+
+## How it works
+
+1. The skill is one folder: `skills/partnerships-manager-agent/SKILL.md` plus 5 reference files and 1 standard-library script that load only when a step needs them.
+2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
+3. It follows the written workflow step by step and asks only for what is missing.
+4. The skill is plain Markdown: no binary, no background process and no account.
+
+## Rules it follows
+
+From `SKILL.md`, word for word:
+
+- Short, plain sentences.
+- Truth with sources. Never claim a listing exists before you have proof. Mark anything you inferred as unverified.
+- Every checkbox on a submission form is a public statement. Tick it only if the fact behind it is true today.
+- Each public act needs its own go from an owner: a pull request, an issue, a form, an email to a partner or a publish. A go for one listing is never a go for the next.
+- Paid tiers, contracts and partner terms go to an owner. Default to the free route.
+- Never call a supplier a partner, never write "powered by" without a written agreement and never show a partner or customer logo without written permission.
+
+</details>
+
+<details>
+<summary><b>When to use it and example prompts</b></summary>
 
 ## When to use it
 
@@ -80,30 +152,10 @@ Prepare our submission to this integration directory. Fetch its rules today, fil
 Score these five tools as integration partners and draft a one-page brief for the best fit. Nothing gets sent.
 ```
 
-## How it works
+</details>
 
-1. The skill is one folder: `skills/partnerships-manager-agent/SKILL.md` plus 5 reference files and 1 standard-library script that load only when a step needs them.
-2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
-3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
-
-## Rules it follows
-
-From `SKILL.md`, word for word:
-
-- Short, plain sentences.
-- Truth with sources. Never claim a listing exists before you have proof. Mark anything you inferred as unverified.
-- Every checkbox on a submission form is a public statement. Tick it only if the fact behind it is true today.
-- Each public act needs its own go from an owner: a pull request, an issue, a form, an email to a partner or a publish. A go for one listing is never a go for the next.
-- Paid tiers, contracts and partner terms go to an owner. Default to the free route.
-- Never call a supplier a partner, never write "powered by" without a written agreement and never show a partner or customer logo without written permission.
-
-## First run
-
-On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
-`.crew/partnerships-manager-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
-defaults. It finds your listings register and approved description, then asks which categories are in scope and how often to recheck. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
-variable names.
+<details>
+<summary><b>Use it with Claude, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents</b></summary>
 
 ## Use it with
 
@@ -111,7 +163,7 @@ Partnerships Manager Agent is one folder in the open Agent Skills format (`skill
 
 | Where | How to add it | Docs |
 |---|---|---|
-| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/xtarvrse-skills` then `/plugin install partnerships-manager-agent@xtarvrse-skills` or copy `skills/partnerships-manager-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
+| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/ai-agents` then `/plugin install partnerships-manager-agent@bhaweshtibrewal` or copy `skills/partnerships-manager-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
 | Claude apps (web, desktop, mobile) | Zip `skills/partnerships-manager-agent/` and upload it as a skill, with code execution on | [Using skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) |
 | Claude API | Upload the folder with the Skills API (`/v1/skills`) | [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | ChatGPT (Business, Enterprise, Healthcare and Edu) | Skills, then Add, then Upload from your computer | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
@@ -134,15 +186,20 @@ mkdir -p ~/.agents/skills && cp -R partnerships-manager-agent/skills/partnership
 
 Helper scripts run only where the agent can run code. The Gemini app and the Claude API give them no internet access.
 
+</details>
+
+<details>
+<summary><b>FAQ</b></summary>
+
 ## FAQ
 
 ### What is Partnerships Manager Agent?
 
-Partnerships Manager Agent is a free, open-source AI agent skill published as part of Xtarvrse Skills. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and timestamped proof after. It also scores and briefs integration and co-marketing partners.
+Partnerships Manager Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and timestamped proof after. It also scores and briefs integration and co-marketing partners.
 
 ### Is Partnerships Manager Agent a Claude skill?
 
-Yes. Partnerships Manager Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the Xtarvrse marketplace.
+Yes. Partnerships Manager Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the crew marketplace.
 
 ### Does Partnerships Manager Agent work with ChatGPT and Gemini?
 
@@ -164,13 +221,18 @@ Run `npx skills add bhaweshtibrewal/partnerships-manager-agent`. The other route
 
 Yes. It is licensed under Apache-2.0, so it can be used, changed and shared, in commercial work too.
 
+</details>
+
+<details>
+<summary><b>Every install route</b></summary>
+
 ## Install
 
-### 1. From the Xtarvrse marketplace (all skills)
+### 1. From the crew marketplace (all agents)
 
 ```text
-/plugin marketplace add bhaweshtibrewal/xtarvrse-skills
-/plugin install partnerships-manager-agent@xtarvrse-skills
+/plugin marketplace add bhaweshtibrewal/ai-agents
+/plugin install partnerships-manager-agent@bhaweshtibrewal
 ```
 
 ### 2. From this repo alone
@@ -202,6 +264,11 @@ tool is under [Use it with](#use-it-with). An agent that does not load skills ca
 
 Installer commands change between versions. If one fails, check it against your tool's docs.
 
+</details>
+
+<details>
+<summary><b>Repo layout and checks</b></summary>
+
 ## Repo layout
 
 ```text
@@ -215,7 +282,7 @@ tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/marketplace.json   single-plugin marketplace
 .github/workflows/check.yml       CI: lint, skill format check, gitleaks
 CHANGELOG.md                      release notes
-assets/                           banner and social preview images
+assets/                           header, demo and social preview images
 llms.txt                          a short map of this repo for coding agents
 CITATION.cff                      how to cite this repo
 .github/repo-meta.json            GitHub description and topics
@@ -232,6 +299,8 @@ pip install skills-ref && agentskills validate skills/partnerships-manager-agent
 
 In CI the word list comes from the `CHECK_BANNED_WORDS` repo secret (the words themselves, one per line) and the
 allow list from the `CHECK_ALLOW_PATTERNS` repo secret (one pattern per line).
+
+</details>
 
 ## About the maker
 
@@ -251,4 +320,4 @@ Apache License 2.0. See `LICENSE` and `NOTICE`. To cite this repo, use `CITATION
 
 Partnerships Manager Agent, Copyright 2026 Bhawesh Tibrewal.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/ai-agents) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)

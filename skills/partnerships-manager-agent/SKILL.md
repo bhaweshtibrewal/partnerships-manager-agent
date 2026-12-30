@@ -1,13 +1,13 @@
 ---
 name: partnerships-manager-agent
 description: >-
-  An AI partnerships manager for a software product: marketplace, directory and registry listings with text that is true today (rule checks, tick tables, one go per public act, timestamped proof from a recheck script) plus partner programmes (integration, co-marketing, referral and reseller partners scored for fit, with one-page briefs and a joint launch checklist). Use when you file, audit or update listings, check which listings are still live, look for integration or co-marketing partners or plan a joint launch. Not for launch-day timing (use launch-planner-agent) or contract terms (use contracts-manager-agent).
+  Use when your product needs to be listed or needs partners: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, updating them after a product change, answering a directory reviewer, deciding whether a paid tier is worth it or finding integration and co-marketing partners. Also for referral and reseller partners, a one-page partner brief and a joint launch checklist. Reads each directory's rules on the day, checks every tick box is true and records timestamped proof with a script. Asks you before every public step. Not for launch-day timing (use launch-planner-agent) or contract terms (use contracts-manager-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/partnerships-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Partnerships Manager Agent
@@ -157,8 +157,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `partnerships-manager-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/partnerships-manager-agent and opens a pull request that adds the
-  text to `skills/partnerships-manager-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/partnerships-manager-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 
