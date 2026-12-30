@@ -7,7 +7,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/partnerships-manager-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Partnerships Manager Agent
@@ -162,6 +162,11 @@ paths or secrets.
   `learnings/partnerships-manager-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
+
+## What the script does not see
+
+`listing_recheck.py` cannot tell a listing from a home page: a directory that sends removed listings to its front page looks live unless `expect` is filled.
+It does not run JavaScript, so text that a page loads later counts as missing.
 
 ## Quality checklist
 

@@ -2,6 +2,16 @@
 
 All notable changes to Partnerships manager are listed here. Versions follow semantic versioning.
 
+## v0.4.1
+
+Fixes to `listing_recheck.py`. Run it again on registers where you filled `expect`: some rows were called live without that text being looked for.
+
+- Fixed: a page that answers "this listing was not found" with status 200 counted as live, even with `expect` filled. The text is now looked for on the page when the row has no `api_url`.
+- Fixed: an empty register gave "0 listings checked" and passed. No rows or no `url` column is now exit 2.
+- Fixed: a register saved by Excel lost its first column. Byte order marks, semicolons and tabs are read.
+- Fixed: `--out` with the name of the register replaced the register. That is now refused.
+- It says how many rows have no `expect` text, because for those rows live means only that the page answered.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.

@@ -9,7 +9,7 @@ import tempfile
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "skills" / "partnerships-manager-agent" / "scripts"
 CASES = {
-    "listing_recheck.py": lambda tmp: [_write(tmp, 'register.csv', 'name,url,status\n'), '--out', str(pathlib.Path(tmp, 'recheck.csv'))],
+    "listing_recheck.py": lambda tmp: [_write(tmp, 'register.csv', 'name,url,status\nA,,\n'), '--out', str(pathlib.Path(tmp, 'recheck.csv'))],
 }
 
 

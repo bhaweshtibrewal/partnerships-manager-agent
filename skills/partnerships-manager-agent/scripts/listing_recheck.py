@@ -3,16 +3,23 @@
 
   listing_recheck.py register.csv [--out recheck.csv] [--timeout 15]
 
-Register columns (case does not matter): directory, url. Optional: api_url, expect.
+Register columns (case does not matter): directory (or name), url. Optional: api_url, expect.
 - url: the public listing page. Its HTTP status is recorded.
-- api_url + expect: a public registry JSON endpoint and a string that must appear in the answer (your name or id).
+- expect: a text that must appear in the answer (your name or id). It is looked for in the api_url answer, or on the
+  listing page when the row has no api_url. Without it, live means only that the page answered 200.
+- api_url: a public registry JSON endpoint.
 State per row: live (200 and, when given, expect found), missing (404 or 410, or expect not found),
 blocked (401, 403, 429, 503 or a bot challenge page), error (anything else, with the reason).
 Never writes "listed" from a guess: blocked rows stay unverified.
+Exit 0 when every listing is live, 1 when one is not, 2 when nothing was checked (no file, no url column, no rows).
 """
 import argparse
 import csv
 import datetime as dt
+import html
+import io
+import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -21,12 +28,32 @@ UA = "listing-recheck/1.0 (+https://github.com/bhaweshtibrewal/partnerships-mana
 CHALLENGE = ("cf-chl", "captcha", "challenge-platform", "are you a robot", "verify you are human")
 
 
+class Stop(Exception):
+    """Nothing could be checked: exit 2 and one line that says why."""
+
+
+def read_rows(path):
+    """Register rows with lower-case column names. Reads files saved by Excel: a byte order mark, semicolons or tabs."""
+    with open(path, "rb") as f:
+        raw = f.read()
+    text = raw.decode("utf-16" if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig")
+    first = text.lstrip().split("\n", 1)[0]
+    table = csv.reader(io.StringIO(text, newline=""), delimiter=max(",;\t", key=first.count))
+    head = [re.sub(r"[\s-]+", "_", h.strip().lower()) for h in next(table, [])]
+    if "url" not in head and "api_url" not in head:
+        raise Stop(f"{path} has no column url (found: {', '.join(h for h in head if h) or 'nothing'})")
+    rows = [dict(zip(head, line)) for line in table if any(c.strip() for c in line)]
+    if not rows:
+        raise Stop(f"{path} has no rows")
+    return rows
+
+
 def fetch(url, timeout=15):
     """Return (status, body_text). Network errors return (None, reason)."""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/json"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, r.read(200_000).decode("utf-8", "replace")
+            return r.status, r.read(2_000_000).decode("utf-8", "replace")
     except urllib.error.HTTPError as e:
         body = e.read(50_000).decode("utf-8", "replace") if e.fp else ""
         return e.code, body
@@ -41,7 +68,8 @@ def classify(status, body, expect=""):
     if status in (404, 410):
         return "missing"
     if status == 200:
-        if expect and expect.lower() not in low:
+        want = " ".join(expect.lower().split())
+        if want and not any(want in " ".join(t.split()) for t in (low, html.unescape(low))):
             return "missing"
         return "live"
     return "error"
@@ -52,11 +80,11 @@ def recheck(rows, fetcher=fetch, now=None):
     out = []
     for r in rows:
         r = {k.strip().lower(): (v or "").strip() for k, v in r.items() if k}
-        res = {"directory": r.get("directory", ""), "checked_at": now}
+        res = {"directory": r.get("directory") or r.get("name", ""), "checked_at": now}
         if r.get("url"):
             s, b = fetcher(r["url"])
             res["page_status"] = s if s is not None else b
-            res["page_state"] = classify(s, b) if s is not None else "error"
+            res["page_state"] = classify(s, b, "" if r.get("api_url") else r.get("expect", "")) if s is not None else "error"
         else:
             res["page_status"], res["page_state"] = "", ""
         if r.get("api_url"):
@@ -84,13 +112,22 @@ FIELDS = ["directory", "state", "page_status", "page_state", "api_status", "api_
 
 
 def main(argv=None):
+    try:
+        return run(argv)
+    except (Stop, OSError, UnicodeError, csv.Error) as e:
+        print(f"listing_recheck: nothing was checked: {e}", file=sys.stderr)
+        return 2
+
+
+def run(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("register")
     p.add_argument("--out", default="")
     p.add_argument("--timeout", type=int, default=15)
     a = p.parse_args(argv)
-    with open(a.register, newline="", encoding="utf-8") as f:
-        rows = list(csv.DictReader(f))
+    if a.out and os.path.exists(a.out) and os.path.samefile(a.out, a.register):
+        raise Stop("--out is the register itself: choose another file")
+    rows = read_rows(a.register)
     res = recheck(rows, lambda u: fetch(u, a.timeout))
     out = open(a.out, "w", newline="", encoding="utf-8") if a.out else sys.stdout
     w = csv.DictWriter(out, fieldnames=FIELDS)
@@ -99,6 +136,9 @@ def main(argv=None):
     if a.out:
         out.close()
     bad = sum(1 for r in res if r["state"] != "live")
+    bare = sum(1 for r in rows if not (r.get("expect") or "").strip())
+    if bare:
+        print(f"note: {bare} row(s) have no expect text, so live means only that the page answered", file=sys.stderr)
     print(f"{len(res)} listings checked, {bad} not proven live", file=sys.stderr)
     return 1 if bad else 0
 

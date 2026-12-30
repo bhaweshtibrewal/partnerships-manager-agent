@@ -1,7 +1,7 @@
 {
   "name": "partnerships-manager-agent",
   "description": "Use when your product needs to be listed or needs partners: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, updating them after a product change, answering a directory reviewer, deciding whether a paid tier is worth it or finding integration and co-marketing partners. Also for referral and reseller partners, a one-page partner brief and a joint launch checklist. Reads each directory's rules on the day, checks every tick box is true and records timestamped proof with a script. Asks you before every public step. Not for launch-day timing (use launch-planner-agent) or contract terms (use contracts-manager-agent).",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": {
     "name": "Bhawesh Tibrewal"
   },
