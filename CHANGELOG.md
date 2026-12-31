@@ -2,6 +2,12 @@
 
 All notable changes to Partnerships manager are listed here. Versions follow semantic versioning.
 
+## v0.5.2
+
+- The page has a new title: "Partnerships Manager: say yes only to partner deals that pay". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.1
 
 - Fixed: a `url` in the register could be a `file://` address. `listing_recheck.py` then opened that file and put its text on the screen or into the proof CSV. Only http and https are asked now. If you ran an older version on a register that others fill in, look through your proof files before you share them.
