@@ -2,6 +2,13 @@
 
 All notable changes to Partnerships manager are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- Fixed: a `url` in the register could be a `file://` address. `listing_recheck.py` then opened that file and put its text on the screen or into the proof CSV. Only http and https are asked now. If you ran an older version on a register that others fill in, look through your proof files before you share them.
+- Fixed: a redirect could lead to a machine in your own network, and the answer was written down as proof. Such addresses are not asked now, also when they stand in the register. When another public host answered, the new last column `ended_at` says where.
+- Fixed: `--out` replaced any file, also last month's proof. It must be a new file now, else the script stops before the first request.
+- Fixed: names from the register could carry codes that change your terminal or a formula that runs in a spreadsheet. Codes are left out and a cell that starts with `=`, `+`, `-` or `@` gets an apostrophe in front.
+
 ## v0.5.0
 
 - New: `partner_deal.py` works out a referral share, a reseller discount or a bounty: what you keep, the highest rate that works, the

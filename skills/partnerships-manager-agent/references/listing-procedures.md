@@ -14,6 +14,8 @@ For each register row, run a check that returns hard evidence and paste the answ
 
 Run `python3 scripts/listing_recheck.py register.csv --out recheck-<date>.csv`. It records each listing URL's HTTP
 status and, where a registry has a public JSON API, whether your name appears, with a UTC timestamp per row.
+Give each run a new file name: the script never replaces older proof. When `ended_at` names another host, the listing page sent the
+script there. Open that row yourself before you call it live.
 
 If a site answers automated requests with 403 or a challenge, the script writes "unverified (blocked)". Never guess
 "listed". A person may check a blocked page in a browser and record what they saw.
