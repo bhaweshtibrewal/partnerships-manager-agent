@@ -1,6 +1,6 @@
 # Partnerships Manager Agent
 
-> Partnerships Manager Agent: AI marketplace listing agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps marketplace, directory and registry listings true today with rule checks and timestamped proof. Free under Apache-2.0.
+> Partnerships Manager Agent: AI marketplace listing agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Know what a partner deal leaves you before you sign it. A script works out what the deal leaves you and says DO NOT SIGN when it loses money, next to a dated table of what known programmes pay. Asks you before every public step. Free under Apache-2.0.
 
 Partnerships Manager Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/partnerships-manager-agent. Apache-2.0. See NOTICE.
