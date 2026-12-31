@@ -5,7 +5,7 @@
 Partnerships Manager Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/partnerships-manager-agent. Apache-2.0. See NOTICE.
 Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
-Licence: Apache-2.0. Version: 0.4.1. The skill file is the source of truth for the workflow.
+Licence: Apache-2.0. Version: 0.5.0. The skill file is the source of truth for the workflow.
 
 ## Use it with
 
@@ -25,6 +25,8 @@ Licence: Apache-2.0. Version: 0.4.1. The skill file is the source of truth for t
 - [submission-templates.md](https://github.com/bhaweshtibrewal/partnerships-manager-agent/blob/main/skills/partnerships-manager-agent/references/submission-templates.md): reference the skill loads on demand
 - [worked-example.md](https://github.com/bhaweshtibrewal/partnerships-manager-agent/blob/main/skills/partnerships-manager-agent/references/worked-example.md): reference the skill loads on demand
 - [listing_recheck.py](https://github.com/bhaweshtibrewal/partnerships-manager-agent/blob/main/skills/partnerships-manager-agent/scripts/listing_recheck.py): standard-library helper script
+- [partner-deal.md](https://github.com/bhaweshtibrewal/partnerships-manager-agent/blob/main/skills/partnerships-manager-agent/references/partner-deal.md): reference the skill loads on demand
+- [partner_deal.py](https://github.com/bhaweshtibrewal/partnerships-manager-agent/blob/main/skills/partnerships-manager-agent/scripts/partner_deal.py): standard-library script the skill runs
 
 ## Install
 

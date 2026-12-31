@@ -1,59 +1,30 @@
-# Partner programme
+# Who to ask first
 
-Partners beyond directory listings: integration partners, co-marketing partners, referral partners and resellers.
-Every message stays a draft for a person. Terms go to contracts before anything is agreed.
+## Find ten names in an hour
 
-## Partner types
+1. Ask your last ten customers: "Who set this up for you?" and "Whom did you ask before you chose?" Those names come first.
+2. Look at who wrote the pages your buyers land on: guides, courses, newsletters and videos about the job, not about your product.
+3. Look in the partner directory of the tool your buyers already use. Agencies there sell to your buyer today.
+4. One row each: name, page that proves it, type, the one client or reader you have in common. No proof, no row.
 
-| Type | What both sides give | Usual first step |
-|---|---|---|
-| Integration | A working connection between the two products, listed on both sides | a technical check of both APIs |
-| Co-marketing | A joint piece: a guide, a webinar, a launch post | a one-page brief |
-| Referral | Introductions of buyers, sometimes for a fee | written referral terms |
-| Reseller | They sell your product to their customers | contracts and pricing, owner only |
+## Score them
 
-## Fit score
+0, 1 or 2 for each line, with the evidence beside it.
 
-Score each line 0, 1 or 2. Write the evidence beside each score.
+| Line | 2 means |
+|---|---|
+| Same buyer | A named customer page or post shows your kind of buyer |
+| A moment | They are in the room when your product is chosen or set up |
+| Works today | The two products or services fit without building anything |
+| Reach | They touch five or more such buyers a month, by public numbers or their own word |
 
-| Line | Question | Evidence |
-|---|---|---|
-| Shared buyer | Do their buyers match your ideal customer profile? | their customer pages, their positioning |
-| Integration value | Would a joint user do something they cannot do today? | a written use case in a user's words |
-| Effort | Can a first version ship in weeks, not quarters? | API docs, the size of the build |
-| Reach | Do they have a channel your buyers read? | their directory, newsletter or community, public numbers only |
+Write to those with 6 or more and a 2 on "Same buyer". Three at a time: you will want to change the message after the first three
+answers. The scores are a rule of thumb to choose an order, not a measurement.
 
-Decision rule: 6 of 8 or more with shared buyer at 2 goes to a brief. Below that, park it with the reason.
-
-## One-page partner brief (draft)
-
-```
-Partner: <name> · type: <integration / co-marketing / referral / reseller>
-Why them: <shared buyer and evidence>
-What a joint user gets: <one sentence, true today or clearly marked as planned by both>
-What we give: <work, listing, content> · what we ask: <work, listing, content>
-First milestone: <one thing, with a date both sides agree>
-Terms needed: <yes, to contracts-manager-agent / none for a first call>
-Fit score: <n of 8>
-```
-
-## Ecosystem partner map
-
-A planning document, kept private. Nothing in it is sent before the owner's yes.
-
-1. **Names sheet.** One row per candidate: name as they publish it, type, fit score, evidence links with dates, status
-   set by the owner. Verify every name on the candidate's own site. A name you cannot verify is not on the sheet.
-2. **Strategy document.** Which two or three partner types matter this year and why. Which candidates come first and
-   the order. What you will not do (for example, no reseller deals before pricing is set).
-3. **Review.** Re-score the sheet every quarter. Drop rows with no movement for two quarters.
-
-## Joint launch checklist
+## A joint piece instead of money
 
 - [ ] Both sides approved the exact words, in writing.
-- [ ] Logos only with written permission from each side.
-- [ ] Both listings or pages are live and proven with a timestamp.
-- [ ] Support routes agreed: who answers which questions.
-- [ ] One owner per side for the launch day.
-- [ ] A review date set two weeks after launch.
-
-Terms, fees, exclusivity and data sharing go to `contracts-manager-agent` before the first commitment.
+- [ ] Logos only with a yes in writing from each side.
+- [ ] Both pages are live and proven with a timestamp.
+- [ ] It is said who answers which question.
+- [ ] A date two weeks later to look at what came of it.

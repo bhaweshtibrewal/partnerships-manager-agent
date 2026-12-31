@@ -2,6 +2,17 @@
 
 All notable changes to Partnerships manager are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New: `partner_deal.py` works out a referral share, a reseller discount or a bounty: what you keep, the highest rate that works, the
+  bad case and a stop point. It says DO NOT SIGN when the deal loses money. Tests included.
+- New: `references/partner-deal.md` with what twelve known programmes pay (read on their own pages on 31 December 2026), a first
+  message, one page of terms to start from and the first 90 days.
+- Changed: the choice of places to list belongs to VP Go To Market Agent. This agent files the listings and looks after them.
+- Changed: `references/partner-programme.md` is about finding and ordering the first ten names. The private partner map and the
+  weekly register report are gone.
+- `SKILL.md` is shorter and gives a first result before it asks anything.
+
 ## v0.4.1
 
 Fixes to `listing_recheck.py`. Run it again on registers where you filled `expect`: some rows were called live without that text being looked for.

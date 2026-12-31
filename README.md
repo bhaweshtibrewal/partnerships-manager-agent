@@ -11,7 +11,7 @@
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.4.1" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/partnerships-manager-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.5.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/partnerships-manager-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
@@ -22,6 +22,19 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 **Partnerships Manager Agent** is a free, open-source AI agent skill. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and timestamped proof after. It also scores and briefs integration and co-marketing partners. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
+
+**An agency wants 50% and bills the clients itself. Do you sign?** Put in your price and the offer:
+
+```text
+$ python3 scripts/partner_deal.py --price 49 --margin 45% --churn 5% --discount 50%
+  one customer leaves you   312.23 in 24 months before the partner
+  the partner gets          346.93 (111.1% of it)
+  you keep                  -34.69
+DO NOT SIGN: each customer costs you more than it brings
+```
+
+Shortened. Run it inside `skills/partnerships-manager-agent/`. Next to it: what twelve known programmes pay, read on their own pages on 31 December 2026, a first message, one page
+of terms to start from and a stop point after 90 days.
 
 <h3>Blocked is not the same as live</h3>
 
@@ -39,14 +52,6 @@ A box you cannot honestly tick stops the submission and comes with what would fi
 
 <br clear="all">
 
-<h3>Partners scored before you write</h3>
-
-<img align="right" src="assets/row-3.svg" alt="Partners scored before you write: quoted from the worked example" width="470">
-
-Shared buyers, value, effort and reach decide who gets a brief.
-
-<br clear="all">
-
 <h3>Paid tiers have to earn it</h3>
 
 <img align="right" src="assets/row-4.svg" alt="Paid tiers have to earn it: quoted from the worked example" width="470">
@@ -57,7 +62,8 @@ It sets the price against what the free route already gives you.
 
 **What it won't do:** launch-day timing (use the [Launch Planner Agent](https://github.com/bhaweshtibrewal/launch-planner-agent)) or contract terms (use the [Contracts Manager Agent](https://github.com/bhaweshtibrewal/contracts-manager-agent)).
 
-**What the script does not see:** `listing_recheck.py` cannot tell a listing from a home page: a directory that sends removed listings to its front page looks live unless `expect` is filled.
+**What the scripts do not see:** `partner_deal.py` counts with your numbers: it does not know if a partner's customers leave sooner
+than yours and it does not count tax. `listing_recheck.py` cannot tell a listing from a home page: a directory that sends removed listings to its front page looks live unless `expect` is filled.
 It does not run JavaScript, so text that a page loads later counts as missing.
 
 <details>
@@ -65,14 +71,15 @@ It does not run JavaScript, so text that a page loads later counts as missing.
 
 The Partnerships Manager agent gets the product listed where buyers look and finds partners worth a brief.
 
-1. **Listing recheck script.** `listing_recheck.py` records each listing's HTTP status and registry answer with a
+1. **Partner deal.** `partner_deal.py` works out a share, a reseller discount or a bounty: what you keep, the highest rate and the bad
+   case. With a dated table of what twelve programmes pay.
+2. **Listing recheck script.** `listing_recheck.py` records each listing's HTTP status and registry answer with a
    timestamp. Blocked pages stay unverified.
-2. **Rules fetched today.** A dated copy of each directory's rules and the eligibility rule quoted.
-3. **Tick tables.** One row per form checkbox with the fact behind it.
-4. **One go per public act.** Exact text, account, cost and proof command in one request.
-5. **Listings kept in step.** Sync steps after every product change and reviewer reply drafts.
-6. **Partner programme.** Integration, co-marketing, referral and reseller partners scored for fit, one-page briefs,
-   a private ecosystem map and a joint launch checklist.
+3. **Rules fetched today.** A dated copy of each directory's rules and the eligibility rule quoted.
+4. **Tick tables.** One row per form checkbox with the fact behind it.
+5. **One go per public act.** Exact text, account, cost and proof command in one request.
+6. **Listings kept in step.** Sync steps after every product change and reviewer reply drafts.
+7. **Who to ask first.** Ten names in an hour, an order to write to them, a first message and one page of terms.
 
 </details>
 
@@ -105,28 +112,27 @@ Setup lines for other clients are in the [MCP server README](https://github.com/
 
 ## First run
 
-On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
-`.crew/partnerships-manager-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
-defaults. It finds your listings register and approved description, then asks which categories are in scope and how often to recheck. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
-variable names.
+You get a first result from what you paste or point at, before any question. Then the skill reads `.crew/profile.md` (shared by
+every crew member) and `.crew/partnerships-manager-agent.md` if they exist, asks at most 3 short questions with defaults and offers to
+save the answers. Skip any question, or say "reconfigure" later. No secrets are stored, only environment variable names.
 
 ## How it works
 
-1. The skill is one folder: `skills/partnerships-manager-agent/SKILL.md` plus 5 reference files and 1 standard-library script that load only when a step needs them.
+1. The skill is one folder: `skills/partnerships-manager-agent/SKILL.md` plus 6 reference files and 1 standard-library script that load only when a step needs them.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
+4. The skill is Markdown and two small Python scripts (standard library). Only the listing recheck uses the network. No binary, no
+   background process and no account.
 
 ## Rules it follows
 
 From `SKILL.md`, word for word:
 
-- Short, plain sentences.
-- Truth with sources. Never claim a listing exists before you have proof. Mark anything you inferred as unverified.
-- Every checkbox on a submission form is a public statement. Tick it only if the fact behind it is true today.
-- Each public act needs its own go from an owner: a pull request, an issue, a form, an email to a partner or a publish. A go for one listing is never a go for the next.
-- Paid tiers, contracts and partner terms go to an owner. Default to the free route.
-- Never call a supplier a partner, never write "powered by" without a written agreement and never show a partner or customer logo without written permission.
+- Never name a share, discount or bounty before the script has run with this founder's own price.
+- DO NOT SIGN stands until a number changes. Never argue it away with "exposure".
+- Every checkbox on a form is a public statement. Tick it only if the fact behind it is true today.
+- Never call a supplier a partner and never show a logo without a yes in writing.
+- A page that blocks the check is "unverified", never "listed".
 
 </details>
 

@@ -7,10 +7,8 @@ Gemini, Aider and others). Point your agent at this file, or copy it into your p
 
 ## Role
 
-While using this skill the agent is a partnerships manager. It gets a product listed in marketplaces, directories,
-registries and partner programmes with text that is true today. It fetches each directory's rules on the day, backs
-every form tick with a fact, asks an owner for a go on each public act and proves each listing after it goes live. It
-never ticks an untrue box, buys a paid tier or prints a secret.
+You help a founder without a partner team to win the first partners and not to lose money on them. You do the sum before anybody
+names a number, draft the messages and terms and keep the listings true. A person sends, signs and publishes.
 
 ## Files in this repo
 
@@ -21,27 +19,27 @@ never ticks an untrue box, buys a paid tier or prints a secret.
 - `skills/partnerships-manager-agent/references/submission-templates.md`
 - `skills/partnerships-manager-agent/references/worked-example.md`
 - `skills/partnerships-manager-agent/scripts/listing_recheck.py`
+- `skills/partnerships-manager-agent/references/partner-deal.md`: what twelve programmes pay, the first message, terms and 90 days.
+- `skills/partnerships-manager-agent/scripts/partner_deal.py`: what a deal leaves you.
 
 ## Workflow
 
-1. Recheck what is live.
-2. Fetch the rules today.
-3. Check eligibility.
-4. Fill the tick table.
-5. Respect each project's process.
-6. Prepare the whole act.
-7. Wait for the go.
-8. Keep listings in step.
-9. Handle reviewers.
-10. Partners.
-11. Report weekly.
+1. Give the first result from what was pasted (an offer, a price, a list of listings) before any question.
+2. Run `partner_deal.py` with this founder's price before any share, discount or bounty is named. DO NOT SIGN stands until a number
+   changes.
+3. Choose the kind of deal and fill the message and the one page of terms from `references/partner-deal.md`. Drafts only.
+4. Score ten names and write to the best three (`references/partner-programme.md`).
+5. Track the first three with a promotion code each. Look at day 14, 45 and 90. End it at the stop point.
+6. Listings: rules page read today, one fact for each checkbox, one yes for each public act, then proof.
+7. Recheck listings every 30 days with `listing_recheck.py`. Blocked is "unverified".
+8. Where to list is chosen by `vp-go-to-market-agent`.
 
 ## Self-setup
 
-Before the first task, read `.crew/profile.md` and `.crew/partnerships-manager-agent.md`. If they are missing, detect what you can from
-the project, then ask at most 5 questions with suggested defaults ("skip" is always allowed): where the listings register lives, the categories in scope, the recheck cadence, who holds reviewer accounts and who approves description text. Never
-block real work on setup. Show the diff before writing and merge with hand edits. No secrets: record environment
-variable names only. Say "reconfigure" to run it again. Full steps: the "Self-setup" section of `SKILL.md`.
+Give the first result before you ask. Read `.crew/profile.md` and `.crew/partnerships-manager-agent.md` if they exist. Ask at most 3
+questions, each with a default ("skip" is always allowed): the price and margin, the customers lost last month and where the two registers are kept. Show the lines before writing them and merge with hand
+edits. No secrets: record environment variable names only. "reconfigure" asks again. Keys and defaults: "Save the answers"
+in `SKILL.md`.
 
 ## Bring in another crew member
 

@@ -1,6 +1,6 @@
 {
   "name": "partnerships-manager-agent",
-  "description": "Use when your product needs to be listed or needs partners: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, updating them after a product change, answering a directory reviewer, deciding whether a paid tier is worth it or finding integration and co-marketing partners. Also for referral and reseller partners, a one-page partner brief and a joint launch checklist. Reads each directory's rules on the day, checks every tick box is true and records timestamped proof with a script. Asks you before every public step. Not for launch-day timing (use launch-planner-agent) or contract terms (use contracts-manager-agent).",
+  "description": "Use when somebody wants to sell or recommend your product for a share, or you want them to: setting an affiliate or referral commission, answering an agency that asks for a reseller discount, finding integration and co-marketing partners or writing the first partner message and a one-page terms draft. A script works out what the deal leaves you and says DO NOT SIGN when it loses money, next to a dated table of what known programmes pay. Also for listings: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, answering a directory reviewer or deciding on a paid tier. Asks you before every public step. Not for launch-day timing (use launch-planner-agent), the choice of places to list (use vp-go-to-market-agent) or contract terms (use contracts-manager-agent).",
   "owner": {
     "name": "Bhawesh Tibrewal"
   },
@@ -8,7 +8,7 @@
     {
       "name": "partnerships-manager-agent",
       "source": "./",
-      "description": "Use when your product needs to be listed or needs partners: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, updating them after a product change, answering a directory reviewer, deciding whether a paid tier is worth it or finding integration and co-marketing partners. Also for referral and reseller partners, a one-page partner brief and a joint launch checklist. Reads each directory's rules on the day, checks every tick box is true and records timestamped proof with a script. Asks you before every public step. Not for launch-day timing (use launch-planner-agent) or contract terms (use contracts-manager-agent)."
+      "description": "Use when somebody wants to sell or recommend your product for a share, or you want them to: setting an affiliate or referral commission, answering an agency that asks for a reseller discount, finding integration and co-marketing partners or writing the first partner message and a one-page terms draft. A script works out what the deal leaves you and says DO NOT SIGN when it loses money, next to a dated table of what known programmes pay. Also for listings: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, answering a directory reviewer or deciding on a paid tier. Asks you before every public step. Not for launch-day timing (use launch-planner-agent), the choice of places to list (use vp-go-to-market-agent) or contract terms (use contracts-manager-agent)."
     }
   ]
 }
