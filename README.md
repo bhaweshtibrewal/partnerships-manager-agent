@@ -19,22 +19,9 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 </div>
 
-**Partnerships Manager Agent** is a free, open-source AI agent skill. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and timestamped proof after. It also scores and briefs integration and co-marketing partners. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Partnerships Manager Agent** is a free, open-source AI agent skill. It works out what a partner deal leaves you before you sign it, finds and orders the first partners to ask and drafts the message and the terms. It also files your listings with a fact behind every form tick and rechecks that they are live. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 ## What it does
-
-**An agency wants 50% and bills the clients itself. Do you sign?** Put in your price and the offer:
-
-```text
-$ python3 scripts/partner_deal.py --price 49 --margin 45% --churn 5% --discount 50%
-  one customer leaves you   312.23 in 24 months before the partner
-  the partner gets          346.93 (111.1% of it)
-  you keep                  -34.69
-DO NOT SIGN: each customer costs you more than it brings
-```
-
-Shortened. Run it inside `skills/partnerships-manager-agent/`. Next to it: what twelve known programmes pay, read on their own pages on 31 December 2026, a first message, one page
-of terms to start from and a stop point after 90 days.
 
 <h3>Blocked is not the same as live</h3>
 
@@ -62,10 +49,6 @@ It sets the price against what the free route already gives you.
 
 **What it won't do:** launch-day timing (use the [Launch Planner Agent](https://github.com/bhaweshtibrewal/launch-planner-agent)) or contract terms (use the [Contracts Manager Agent](https://github.com/bhaweshtibrewal/contracts-manager-agent)).
 
-**What the scripts do not see:** `partner_deal.py` counts with your numbers: it does not know if a partner's customers leave sooner
-than yours and it does not count tax. `listing_recheck.py` cannot tell a listing from a home page: a directory that sends removed listings to its front page looks live unless `expect` is filled.
-It does not run JavaScript, so text that a page loads later counts as missing.
-
 <details>
 <summary><b>Everything it does, in full</b></summary>
 
@@ -80,6 +63,23 @@ The Partnerships Manager agent gets the product listed where buyers look and fin
 5. **One go per public act.** Exact text, account, cost and proof command in one request.
 6. **Listings kept in step.** Sync steps after every product change and reviewer reply drafts.
 7. **Who to ask first.** Ten names in an hour, an order to write to them, a first message and one page of terms.
+
+**An agency wants 50% and bills the clients itself. Do you sign?** Put in your price and the offer:
+
+```text
+$ python3 scripts/partner_deal.py --price 49 --margin 45% --churn 5% --discount 50%
+  one customer leaves you   312.23 in 24 months before the partner
+  the partner gets          346.93 (111.1% of it)
+  you keep                  -34.69
+DO NOT SIGN: each customer costs you more than it brings
+```
+
+Shortened. Run it inside `skills/partnerships-manager-agent/`. Next to it: what twelve known programmes pay, read on their own pages on 31 December 2026, a first message, one page
+of terms to start from and a stop point after 90 days.
+
+**What the scripts do not see:** `partner_deal.py` counts with your numbers: it does not know if a partner's customers leave sooner
+than yours and it does not count tax. `listing_recheck.py` cannot tell a listing from a home page: a directory that sends removed listings to its front page looks live unless `expect` is filled.
+It does not run JavaScript, so text that a page loads later counts as missing.
 
 </details>
 
@@ -118,7 +118,7 @@ save the answers. Skip any question, or say "reconfigure" later. No secrets are 
 
 ## How it works
 
-1. The skill is one folder: `skills/partnerships-manager-agent/SKILL.md` plus 6 reference files and 1 standard-library script that load only when a step needs them.
+1. The skill is one folder: `skills/partnerships-manager-agent/SKILL.md` plus 6 reference files and 2 standard-library scripts that load only when a step needs them.
 2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
 3. It follows the written workflow step by step and asks only for what is missing.
 4. The skill is Markdown and two small Python scripts (standard library). Only the listing recheck uses the network. No binary, no
@@ -204,7 +204,7 @@ Helper scripts run only where the agent can run code. The Gemini app and the Cla
 
 ### What is Partnerships Manager Agent?
 
-Partnerships Manager Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and timestamped proof after. It also scores and briefs integration and co-marketing partners.
+Partnerships Manager Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It works out what a partner deal leaves you before you sign it, finds and orders the first partners to ask and drafts the message and the terms. It also files your listings with a fact behind every form tick and rechecks that they are live.
 
 ### Is Partnerships Manager Agent a Claude skill?
 
