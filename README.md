@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Partnerships Manager Agent: List a product in marketplaces and registries with true text. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="Partnerships Manager Agent: Know what a partner deal leaves you before you sign it. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Partnerships Manager Agent: AI marketplace listing agent
 
-<h3>The partnerships manager that checks your listings are still live.</h3>
+<h3>Know what a partner deal leaves you before you sign it.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: a listing that has gone missing, then the reason, the fix and the request for a go." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of partner_deal.py: a half-price offer loses money on every customer, then a share for twelve months holds." width="100%"></picture></p>
 
 </div>
 
@@ -23,9 +23,17 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 ## What it does
 
+<h3>What known programmes pay</h3>
+
+<img align="right" src="assets/row-1.svg" alt="What known programmes pay: quoted from the worked example" width="470">
+
+A dated table from their own pages, so you know what is usual before you name a number.
+
+<br clear="all">
+
 <h3>Blocked is not the same as live</h3>
 
-<img align="right" src="assets/row-1.svg" alt="Blocked is not the same as live: quoted from the worked example" width="470">
+<img align="right" src="assets/row-2.svg" alt="Blocked is not the same as live: quoted from the worked example" width="470">
 
 When a site refuses the check, the listing stays unverified until a person looks.
 
@@ -33,7 +41,7 @@ When a site refuses the check, the listing stays unverified until a person looks
 
 <h3>Every tick box is true</h3>
 
-<img align="right" src="assets/row-2.svg" alt="Every tick box is true: quoted from the worked example" width="470">
+<img align="right" src="assets/row-3.svg" alt="Every tick box is true: quoted from the worked example" width="470">
 
 A box you cannot honestly tick stops the submission and comes with what would fix it.
 
@@ -47,7 +55,7 @@ It sets the price against what the free route already gives you.
 
 <br clear="all">
 
-**What it won't do:** launch-day timing (use the [Launch Planner Agent](https://github.com/bhaweshtibrewal/launch-planner-agent)) or contract terms (use the [Contracts Manager Agent](https://github.com/bhaweshtibrewal/contracts-manager-agent)).
+**What it won't do:** launch-day timing (use the [Launch Planner Agent](https://github.com/bhaweshtibrewal/launch-planner-agent)), the choice of places to list (use the [VP Go-to-Market Agent](https://github.com/bhaweshtibrewal/vp-go-to-market-agent)) or contract terms (use the [Contracts Manager Agent](https://github.com/bhaweshtibrewal/contracts-manager-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
@@ -80,6 +88,21 @@ of terms to start from and a stop point after 90 days.
 **What the scripts do not see:** `partner_deal.py` counts with your numbers: it does not know if a partner's customers leave sooner
 than yours and it does not count tax. `listing_recheck.py` cannot tell a listing from a home page: a directory that sends removed listings to its front page looks live unless `expect` is filled.
 It does not run JavaScript, so text that a page loads later counts as missing.
+
+</details>
+
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
+
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/partnerships-manager-agent
+cd partnerships-manager-agent/skills/partnerships-manager-agent
+python3 scripts/partner_deal.py --price 49 --margin 45% --churn 5% --discount 50%
+python3 scripts/partner_deal.py --price 49 --margin 80% --churn 5% --commission 30% --months 12
+```
 
 </details>
 
