@@ -1,5 +1,5 @@
 {
-  "description": "Partnerships Manager Agent: AI marketplace listing agent, a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps marketplace, directory and registry listings true today with rule checks and timestamped proof. Apache-2.0.",
+  "description": "Partnerships Manager Agent: AI marketplace listing agent, a free, open-source AI agent skill for any AI assistant or agent. It keeps marketplace, directory and registry listings true today with rule checks and timestamped proof. Apache-2.0.",
   "homepage": "https://bhaweshtibrewal.com/ai-agents/partnerships-manager-agent/",
   "topics": [
     "partnerships",
@@ -12,16 +12,13 @@
     "integrations",
     "go-to-market",
     "agent-skills",
-    "claude-skills",
-    "claude-code-skill",
     "open-source",
-    "codex-skills",
-    "chatgpt-skills",
-    "gemini-skills",
-    "cursor-skills",
-    "copilot-skills",
     "ai-agent-skills",
-    "xtarvrse"
+    "xtarvrse",
+    "ai-assistant",
+    "agent-skill",
+    "skill-md",
+    "ai-coding-agent"
   ],
   "social_preview": "assets/social-preview.png"
 }

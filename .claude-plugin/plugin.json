@@ -1,7 +1,7 @@
 {
   "name": "partnerships-manager-agent",
   "description": "Use when somebody wants to sell or recommend your product for a share, or you want them to: setting an affiliate or referral commission, answering an agency that asks for a reseller discount, finding integration and co-marketing partners or writing the first partner message and a one-page terms draft. A script works out what the deal leaves you and says DO NOT SIGN when it loses money, next to a dated table of what known programmes pay. Also for listings: submitting to a marketplace, app store, directory or MCP registry, checking which listings are still live, answering a directory reviewer or deciding on a paid tier. Asks you before every public step. Not for launch-day timing (use launch-planner-agent), the choice of places to list (use vp-go-to-market-agent) or contract terms (use contracts-manager-agent).",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "author": {
     "name": "Bhawesh Tibrewal"
   },

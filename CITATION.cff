@@ -2,15 +2,15 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
 title: "Partnerships Manager Agent"
-abstract: "Partnerships Manager Agent: AI marketplace listing agent. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and proof after. Works in Claude Code and any agent that reads AGENTS.md. Free and open source under Apache-2.0."
+abstract: "Partnerships Manager Agent: AI marketplace listing agent. It lists a product in marketplaces, directories and registries with true text, a fact behind every form tick, one go per public act and proof after. Works in any AI assistant or agent that loads Agent Skills or reads AGENTS.md. Free and open source under Apache-2.0."
 authors:
   - given-names: "Bhawesh"
     family-names: "Tibrewal"
 repository-code: "https://github.com/bhaweshtibrewal/partnerships-manager-agent"
 url: "https://github.com/bhaweshtibrewal/ai-agents"
 license: Apache-2.0
-version: "0.5.2"
-date-released: 2027-01-01
+version: "0.5.3"
+date-released: 2027-01-02
 keywords:
   - "AI marketplace listing agent"
   - "app marketplace listing"
@@ -18,12 +18,7 @@ keywords:
   - "MCP registry submission"
   - "integration partnerships"
   - "listing proof"
-  - "Claude Code skill for partnerships"
+  - "AI agent skill for partnerships"
   - "AI agent skill"
   - "Agent Skills format"
-  - "Claude skill"
-  - "Claude Code skill"
-  - "ChatGPT skill"
-  - "Gemini skill"
-  - "Codex skill"
   - "AGENTS.md"
